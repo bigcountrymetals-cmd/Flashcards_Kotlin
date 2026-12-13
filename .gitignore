@@ -1,0 +1,7 @@
+# Project exclude paths
+/.gradle/
+/build/
+/Flashcards (Kotlin)/task/build/
+/Flashcards (Kotlin)/task/out/
+/Flashcards (Kotlin)/task/out/production/classes/
+/util/build/

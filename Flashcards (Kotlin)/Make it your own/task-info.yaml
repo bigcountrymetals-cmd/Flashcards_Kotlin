@@ -1,0 +1,13 @@
+type: edu
+files:
+  - name: src/flashcards/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/FlashcardsTest.java
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/83/stages/459/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sat, 12 Dec 2026 18:33:42 UTC"
+record: -1

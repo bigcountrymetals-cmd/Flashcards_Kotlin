@@ -1,0 +1,23 @@
+Input the action (add, remove, import, export, ask, exit, log, hardest card, reset stats):
+add
+The card:
+Great Britain
+The definition of the card:
+London
+The pair ("Great Britain":"London") has been added.
+
+Input the action (add, remove, import, export, ask, exit, log, hardest card, reset stats):
+import
+File name:
+capitals.txt
+5 cards have been loaded.
+
+Input the action (add, remove, import, export, ask, exit, log, hardest card, reset stats):
+export
+File name:
+capitals.txt
+6 cards have been saved.
+
+Input the action (add, remove, import, export, ask, exit, log, hardest card, reset stats):
+exit
+Bye bye!
